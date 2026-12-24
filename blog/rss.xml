@@ -2,5 +2,5 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Bahadır Gemalmaz blog</title><link>https://bahadirgemalmaz.vercel.app/blog/</link><description>Yapay zekâ ve yazılım gündemi, küçük işletmenin gözünden. Bahadır Gemalmaz'dan her pazartesi bir yazı.</description><language>tr</language>
 <atom:link href="https://bahadirgemalmaz.vercel.app/blog/rss.xml" rel="self" type="application/rss+xml"/>
-
+<item><title>Küçük esnaf 2027'de kâğıt fatura kesebilir mi?</title><link>https://bahadirgemalmaz.vercel.app/blog/kucuk-esnaf-2027-kagit-fatura/</link><guid>https://bahadirgemalmaz.vercel.app/blog/kucuk-esnaf-2027-kagit-fatura/</guid><pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate><description>Basit usul ve işletme hesabındaki esnaf için 1 Ocak 2027'den itibaren 3 bin lira sınırı kalkıyor; istisnalar dışında fatura e-Arşiv olarak düzenlenecek.</description></item>
 </channel></rss>
