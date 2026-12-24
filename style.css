@@ -111,6 +111,7 @@ h1{font-size:min(8.3vw,119px);font-weight:820;font-stretch:125%;letter-spacing:-
 
 @media (max-width:1000px){.order .p{padding:14px;font-size:1rem}}
 @media (max-width:760px){
+  .top nav{gap:16px}
   h1{font-size:13.7vw}
   .intro{flex-direction:column;align-items:stretch}
   .stage{height:560px}
@@ -133,3 +134,28 @@ h1{font-size:min(8.3vw,119px);font-weight:820;font-stretch:125%;letter-spacing:-
   .big{gap:22px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stage{transition:none}}
+
+/* Blog */
+.post-head{padding-block:clamp(28px,5vw,72px) clamp(40px,6vw,88px)}
+.post-head h1{font-size:clamp(2.125rem,5.4vw,4.75rem);font-stretch:118%;font-weight:780;letter-spacing:-.03em;line-height:1.04;max-width:18ch;margin:0;overflow-wrap:break-word}
+.post-head p{margin-top:22px;font-size:1.1875rem}
+.post{max-width:66ch;padding-block:clamp(40px,6vw,80px) 48px;font-size:1.1875rem;line-height:1.65}
+.post h2{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.015em;margin-top:52px}
+.post p,.post ul{margin-top:20px}
+.post ul{padding-left:1.2em}
+.post li{margin-top:8px}
+.post a{overflow-wrap:anywhere}
+.post>p:first-child{margin-top:0;font-size:1.375rem;line-height:1.5}
+.post-end{max-width:66ch;border-top:2px solid var(--derin);padding-block:24px clamp(64px,8vw,112px)}
+.post-end p+p{margin-top:14px;font-weight:650}
+.posts{list-style:none;padding-block:clamp(40px,6vw,80px)}
+.posts li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;padding-block:28px;border-top:2px solid var(--derin)}
+.posts h2,.posts h3{font-size:clamp(1.375rem,2.6vw,2rem);font-weight:720;letter-spacing:-.015em}
+.posts a{text-decoration:none}
+.posts a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.posts p{grid-column:1;max-width:62ch}
+.posts time{grid-column:2;grid-row:1;padding-top:.5em}
+.latest{padding-block:0 clamp(72px,10vw,140px)}
+.latest .posts{padding-block:clamp(28px,4vw,48px) 12px}
+.latest>p a{font-weight:650}
+@media (max-width:760px){.posts li{grid-template-columns:minmax(0,1fr)}.posts time{grid-column:1;grid-row:auto;padding-top:0}}
