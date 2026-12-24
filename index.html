@@ -1,209 +1,149 @@
 <!DOCTYPE html>
 <html lang="tr">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Küçük ve orta ölçekli işletmeler için dijital işletme sistemi. Tek pencereden çalışan bir düzen.">
-  <title>Dijital İşletme Sistemi — Bahadır Gemalmaz</title>
-
-  <!-- Font: Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bahadır Gemalmaz, Full Stack Geliştirici</title>
+<meta name="description" content="Bahadır Gemalmaz, Silifke merkezli Simay Teknoloji'nin full stack geliştiricisi. İşletmelerin dağınık dijital işlerini tek pencerede toplayan yazılımlar yapıyor.">
+<link rel="canonical" href="https://bahadirgemalmaz.vercel.app/">
+<meta name="theme-color" content="#8fd0c6">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://bahadirgemalmaz.vercel.app/">
+<meta property="og:title" content="Bahadır Gemalmaz, Full Stack Geliştirici">
+<meta property="og:description" content="İşletmelerin dağınık dijital işlerini tek pencerede toplayan yazılımlar.">
+<meta property="og:image" content="https://bahadirgemalmaz.vercel.app/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Bahadır Gemalmaz","jobTitle":"Full Stack Geliştirici","url":"https://bahadirgemalmaz.vercel.app/","image":"https://bahadirgemalmaz.vercel.app/img/bahadir-gemalmaz.webp","worksFor":{"@type":"Organization","name":"Simay Teknoloji","url":"https://simay.tech"},"sameAs":["https://github.com/bahadirdeveloper","https://www.linkedin.com/in/bahad%C4%B1r-gemalmaz-839632379/"]}
+</script>
+<script src="script.js" defer></script>
 </head>
-
 <body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
 
-  <!-- Corner Motifs: Sistemin bilinçli tasarım izleri -->
-  <div class="corner-motif-left">+</div>
-  <div class="corner-motif-right">
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
+<div class="hero">
+  <header class="top wrap">
+    <p>Full stack geliştirici, <a href="https://simay.tech">Simay Teknoloji</a></p>
+    <nav aria-label="Sayfa bölümleri">
+      <a href="#isler">İşler</a>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <h1>Bahadır Gemalmaz</h1>
+    <div class="intro">
+      <p>Fiş, defter, tablo, mesaj. İşletmelerin dört bir yana dağılmış işlerini tek pencerede toplayan yazılımlar yapıyorum.</p>
+      <button type="button" id="toggle" class="btn" hidden>Hepsini düzene sok</button>
+    </div>
   </div>
 
-  <main class="page-container">
+  <div class="stage" id="stage" role="group" aria-label="Dağınık iş evrakları ve onları düzene sokan, taşınabilir bir pencere">
+    <div class="layer order" id="order" aria-hidden="true">
+      <div class="p p-fis"><b>Kasa fişi</b><i></i><i></i><i></i><i></i></div>
+      <div class="p p-mesaj"><b>Mesajlar</b><q>Akşama yer var mı?</q></div>
+      <div class="p p-tablo"><b>stok_son_SON.xls</b><span class="cells"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+      <div class="p p-qr"><b>Menü</b>
+        <svg viewBox="0 0 11 11" shape-rendering="crispEdges"><path d="M0 0h4v4H0zM1 1v2h2V1zM7 0h4v4H7zM8 1v2h2V1zM0 7h4v4H0zM1 8v2h2V8zM5 0h1v2H5zM5 3h1v2H5zM0 5h2v1H0zM3 5h1v1H3zM6 5h2v1H6zM9 5h2v1H9zM5 6h1v2H5zM7 7h1v1H7zM9 7h1v2H9zM6 9h2v2H6zM9 10h2v1H9zM5 8h1v1H5z" fill-rule="evenodd"/></svg></div>
+      <div class="p p-defter"><b>Cari defter</b><i></i><i></i><i></i></div>
+      <div class="p p-takvim"><b>Randevular</b><span class="days"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+      <div class="p p-not"><b>Not</b><q>Tedarikçiyi ara!!</q></div>
+      <div class="p p-sifre"><b>Panel girişi</b><q>Şifre neydi?</q></div>
+    </div>
+    <div class="frame" id="frame" hidden>
+      <button type="button" class="grip" id="grip" aria-label="Pencereyi sürükle ya da ok tuşlarıyla taşı">Pencereyi sürükle</button>
+    </div>
+  </div>
+</div>
 
-    <!-- ========================================
-         SYS/01 — HERO
-         Açılış: Sistemin ne olduğunu tek cümlede ifade eder
-         ======================================== -->
-    <section class="section hero">
-      <div class="section-inner">
-        <span class="sys-label">SYS/01</span>
-        <h1 class="hero-title">
-          Dijitalde kaybolan işletmeler için<br>
-          tek pencereden çalışan bir düzen kuruyorum.
-        </h1>
-        <p class="hero-subtitle">
-          Küçük ve orta ölçekli işletmeler için<br>
-          işletmeye özel dijital işletme sistemi.
-        </p>
+<main id="icerik">
+  <section id="isler" class="wrap works">
+    <h2>Yayındaki işler</h2>
+    <p class="lead">Üçü Simay Teknoloji'nin kendi ürünü, üçü müşteri sitesi. Hepsini açıp gezebilirsiniz.</p>
+
+    <a class="work big" href="https://www.menusmy.com">
+      <img src="img/menu.webp" width="1440" height="900" alt="Menü ürününün ana sayfası: telefonda açılmış örnek bir restoran menüsü">
+      <div>
+        <h3>Menü</h3>
+        <p>Kafe ve restoranlar için QR menü. Misafir masadaki kodu okutup siparişini veriyor, sipariş masa numarasıyla işletmenin ekranına düşüyor.</p>
+        <span class="url">menusmy.com</span>
       </div>
-    </section>
+    </a>
+    <div class="two">
+      <a class="work" href="https://www.finsmy.com">
+        <img src="img/fin.webp" width="1440" height="900" loading="lazy" alt="Fin ürününün ana sayfası: finansal özet paneli">
+        <h3>Fin</h3>
+        <p>Cari hesabı Excel'den kurtaran finans takibi. Alacak, verecek, vade ve gelir gider raporu bir arada.</p>
+        <span class="url">finsmy.com</span>
+      </a>
+      <a class="work" href="https://www.batianaliz.com">
+        <img src="img/batianaliz.webp" width="1440" height="900" loading="lazy" alt="Batı Analiz ana sayfası: kovboy temalı çizim">
+        <h3>Batı Analiz</h3>
+        <p>Futbol maçlarını açılış oranları, canlı veri ve geçmiş örüntülerle okuyan analiz platformu. Web ve mobil birlikte çalışıyor. 18 yaş ve üzeri içindir.</p>
+        <span class="url">batianaliz.com</span>
+      </a>
+    </div>
 
-    <!-- ========================================
-         SYS/02 — NE DEĞİLİM
-         Sınırların net ifadesi: Bu hizmet ne değildir
-         ======================================== -->
-    <section class="section">
-      <div class="section-inner">
-        <span class="sys-label">SYS/02</span>
-        <h2 class="section-heading">Ne Değilim</h2>
-        <ul class="statement-list">
-          <li>Web sitesi yapan biri değilim</li>
-          <li>Sosyal medya yöneten biri değilim</li>
-          <li>Reklam paketi satan biri değilim</li>
-          <li>Hazır şablonlar kurup geçen biri değilim</li>
-          <li>Hızlı sonuç vaadi veren biri değilim</li>
-        </ul>
-        <p class="section-footer">
-          Benim işim araçları satmak değil,<br>
-          işletmenin dijital düzenini kurmaktır.
-        </p>
-      </div>
-    </section>
+    <h3 class="sub">Müşteri siteleri</h3>
+    <div class="three">
+      <a class="work" href="https://avaxdefence.com">
+        <img src="img/avax.webp" width="1440" height="900" loading="lazy" alt="Avax Defence ana sayfası">
+        <h4>Avax Defence</h4>
+        <p>Kuantum teknolojileri şirketi için dört dilli kurumsal site.</p>
+      </a>
+      <a class="work" href="https://effemimarlik.vercel.app">
+        <img src="img/effe.webp" width="1440" height="900" loading="lazy" alt="Effe Proje ve Mimarlık ana sayfası">
+        <h4>Effe Mimarlık</h4>
+        <p>Silifke'de konut ve villa tasarlayan ofisin projeleri ve hizmetleri.</p>
+      </a>
+      <a class="work" href="https://silifke-ziraat-odasi.vercel.app">
+        <img src="img/ziraat.webp" width="1440" height="900" loading="lazy" alt="Silifke Ziraat Odası ana sayfası">
+        <h4>Silifke Ziraat Odası</h4>
+        <p>Çiftçiler için duyuru, indirim ve hizmet portalı.</p>
+      </a>
+    </div>
+  </section>
 
-    <!-- ========================================
-         SYS/03 — NASIL DÜŞÜNÜRÜM
-         Temel prensipler: Sistemin arkasındaki düşünce yapısı
-         ======================================== -->
-    <section class="section">
-      <div class="section-inner">
-        <span class="sys-label">SYS/03</span>
-        <h2 class="section-heading">Nasıl Düşünürüm</h2>
-        <div class="principles-grid">
-          <div class="principle">
-            <h3 class="principle-title">Önce düzen, sonra büyüme</h3>
-            <p class="principle-text">
-              Büyüme, düzensiz bir yapının üzerine inşa edilemez.
-              Önce neyin nerede olduğu netleşmeli, sonra ölçeklenmeli.
-            </p>
-          </div>
-          <div class="principle">
-            <h3 class="principle-title">Tek pencere prensibi</h3>
-            <p class="principle-text">
-              Her şey tek bir noktadan görülebilmeli.
-              Dağınık araçlar yerine, birbirine bağlı bir sistem.
-            </p>
-          </div>
-          <div class="principle">
-            <h3 class="principle-title">Araç değil sistem kurarım</h3>
-            <p class="principle-text">
-              Araçlar tek başına çözüm değildir.
-              Önemli olan araçların birlikte nasıl çalıştığıdır.
-            </p>
-          </div>
-          <div class="principle">
-            <h3 class="principle-title">Sürdürülebilirlik > Hız</h3>
-            <p class="principle-text">
-              Hızlı sonuçlar çoğu zaman kısa ömürlüdür.
-              Kalıcı olan, tekrar edilebilir ve bakımı kolay olandır.
-            </p>
-          </div>
-        </div>
+  <section class="how">
+    <div class="wrap">
+      <h2>Araç değil, sistem kurarım</h2>
+      <dl>
+        <div><dt>Önce düzen, sonra büyüme</dt><dd>Düzensiz bir yapının üzerine büyüme kurulmaz. Önce neyin nerede olduğu netleşir, sonra ölçeklenir.</dd></div>
+        <div><dt>Her şey tek pencerede</dt><dd>Birbirinden kopuk araçlar yerine, tek noktadan görülebilen bağlı bir yapı.</dd></div>
+        <div><dt>Kalıcı olan, bakımı kolay olandır</dt><dd>Hızlı sonuçların çoğu kısa ömürlüdür. Tekrar edilebilen ve sürdürülebilen işi tercih ederim.</dd></div>
+      </dl>
+    </div>
+  </section>
 
-        <!-- Gateway Button: Mimari geçit -->
-        <div class="gateway-wrapper">
-          <a href="https://simay.tech" target="_blank" rel="noopener" class="gateway-button">
-            Sistemi simay.tech üzerinde gör
-            <span class="arrow">→</span>
-          </a>
-        </div>
+  <section id="hakkimda" class="wrap about">
+    <img src="img/bahadir-gemalmaz.webp" width="600" height="750" loading="lazy" alt="Bahadır Gemalmaz, gözlük, beyaz gömlek ve gri ceketle">
+    <div>
+      <h2>Ekranın önü de arkası da</h2>
+      <p>2025'te Silifke'de kurulan Simay Teknoloji'nin iki kişilik çekirdek ekibinde geliştiriciyim. Arayüzle birlikte arkasındaki veritabanı, ödeme ve bildirim altyapısı üzerinde de çalışıyorum.</p>
+      <p>Araçlarım arasında TypeScript, React, Next.js, Supabase ve PayTR var.</p>
+      <p>Simay'ın hedefi benim de hedefim: küçük şehirlerden büyük teknolojiler çıkabileceğini göstermek.</p>
+    </div>
+  </section>
+</main>
 
-      </div>
-    </section>
-
-    <!-- ========================================
-         SYS/04 — NE TÜR PROBLEMLERLE ÇALIŞIRIM
-         Problemler: Hangi durumlar bu sistem için uygun
-         ======================================== -->
-    <section class="section">
-      <div class="section-inner">
-        <span class="sys-label">SYS/04</span>
-        <h2 class="section-heading">Ne Tür Problemlerle Çalışırım</h2>
-        <ul class="statement-list">
-          <li>Dijitalde var ama nereden başladığını bilmeme</li>
-          <li>Araçların birbirinden kopuk olması</li>
-          <li>Ölçememe ve kontrol edememe</li>
-          <li>Dışarıdan hizmet alınıp neye sahip olunduğunun bilinmemesi</li>
-          <li>"Bir şeyler yapılıyor ama kontrol bende değil" hissi</li>
-        </ul>
-        <p class="section-footer">
-          Bu problemler tek tek değil,<br>
-          birlikte ele alınmalıdır.
-        </p>
-      </div>
-    </section>
-
-    <!-- ========================================
-         SYS/05 — KİMLER İÇİN / KİMLER İÇİN DEĞİL
-         Hedef kitle tanımı: Net sınırlar
-         ======================================== -->
-    <section class="section">
-      <div class="section-inner">
-        <span class="sys-label">SYS/05</span>
-        <h2 class="section-heading">Kimler İçin</h2>
-        <div class="two-columns">
-          <div class="column">
-            <h3 class="column-title">Uygun Olanlar</h3>
-            <ul class="column-list">
-              <li>Küçük ve orta ölçekli işletmeler</li>
-              <li>Dijitalde düzen isteyenler</li>
-              <li>Kontrolü elinde tutmak isteyenler</li>
-              <li>Önce altyapı diyenler</li>
-            </ul>
-          </div>
-          <div class="column">
-            <h3 class="column-title">Uygun Olmayanlar</h3>
-            <ul class="column-list">
-              <li>Sadece web sitesi isteyenler</li>
-              <li>Sadece reklamla sonuç bekleyenler</li>
-              <li>Hız takıntısı olanlar</li>
-              <li>Dijitali tamamen dışarı bırakmak isteyenler</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================
-         SYS/06 — SESSİZ TEMAS
-         İletişim: Satış değil, durum tespiti
-         ======================================== -->
-    <section class="section contact-section">
-      <div class="section-inner">
-        <span class="sys-label">SYS/06</span>
-        <p class="contact-text">
-          Eğer işletmeni dijitalde yeniden düzenlemen<br>
-          gerektiğini hissediyorsan, bunu konuşabiliriz.
-        </p>
-        <p class="contact-note">
-          İlk adım bir satış görüşmesi değil, durum tespitidir.
-        </p>
-        <a href="mailto:bahdevpro@gmail.com" class="contact-email">
-          bahdevpro@gmail.com
-        </a>
-
-        <!-- Footer Gateway: Küçük tekrar -->
-        <div class="footer-gateway">
-          <a href="https://simay.tech" target="_blank" rel="noopener" class="gateway-button">
-            Sistemi simay.tech üzerinde gör
-            <span class="arrow">→</span>
-          </a>
-        </div>
-
-      </div>
-    </section>
-
-  </main>
-
+<footer id="iletisim" class="contact">
+  <div class="wrap">
+    <h2>Dağılan ne varsa konuşalım</h2>
+    <p class="lead">İlk adım satış görüşmesi değil, durum tespiti.</p>
+    <ul>
+      <li><a href="https://wa.me/905057770314"><span>WhatsApp</span><span>0505 777 03 14</span></a></li>
+      <li><a href="https://www.linkedin.com/in/bahad%C4%B1r-gemalmaz-839632379/"><span>LinkedIn</span><span>Bahadır Gemalmaz</span></a></li>
+      <li><a href="https://github.com/bahadirdeveloper"><span>GitHub</span><span>bahadirdeveloper</span></a></li>
+    </ul>
+    <p class="end">Silifke, Mersin</p>
+  </div>
+</footer>
 </body>
-
 </html>
